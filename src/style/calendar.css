@@ -1,0 +1,87 @@
+/* src/style/calendar.css */
+
+.todo-board {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 24px;
+  align-items: start;
+  margin-top: 24px;
+  text-align: left;
+}
+
+/* ---------- Календарь ---------- */
+.calendar-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.calendar-title {
+  flex: 1;
+  text-align: center;
+  text-transform: capitalize;
+}
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+}
+.calendar-weekday {
+  text-align: center;
+  font-size: 12px;
+  opacity: 0.6;
+}
+.calendar-day {
+  position: relative;
+  aspect-ratio: 1;
+  padding: 0;
+  border-radius: 8px;
+}
+.calendar-day.today {
+  outline: 2px solid #4f8cff;
+}
+.calendar-day.selected {
+  background: #4f8cff;
+  color: #fff;
+}
+.calendar-badge {
+  position: absolute;
+  top: 2px;
+  right: 4px;
+  min-width: 16px;
+  font-size: 10px;
+  line-height: 16px;
+  border-radius: 8px;
+  background: #ff6b6b;
+  color: #fff;
+}
+
+/* ---------- Задачи дня ---------- */
+.day-tasks ul { 
+  list-style: none; 
+  padding: 0; 
+}
+.day-tasks li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+}
+.day-tasks li.done label { 
+  text-decoration: line-through; 
+  opacity: 0.5; 
+}
+.day-tasks form { 
+  display: flex; 
+  gap: 8px; 
+  margin-top: 12px; 
+}
+.day-tasks form input { 
+  flex: 1; 
+}
+.error { 
+  color: red; 
+}
+.muted { 
+  opacity: 0.6; 
+}
